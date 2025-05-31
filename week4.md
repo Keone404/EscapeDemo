@@ -6,7 +6,7 @@ This week, I took over the game that had been initially developed by my teammate
 
 I needed the cube generation to be easily adjustable for debugging purposes, so I created a cube generation script. I designed two classes for this: BubbleSpawner, which is responsible for spawning cubes within a defined area — both initially and at regular intervals; and BubbleMovement, which controls the behaviour of each cube, including upward movement, rotation, opacity transitions, and lifespan.
 
-![Screenshot 2025-05-31 212509](https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/assets/1215/1813e4b4-3fe9-4f7a-837b-dad148e9b7d7)
+![Screenshot 2025-05-31 213406](https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/assets/1215/a76455a4-99b8-40b4-b5ae-39f533d40252)
 
 The initial cube generation didn’t quite meet expectations — there were either too many or too few cubes, some appeared directly on the “track” causing clipping issues, and others continued spawning without disappearing, eventually overcrowding the scene. Fortunately, after revising the code and fine-tuning the generation parameters, these issues were successfully resolved.
 
