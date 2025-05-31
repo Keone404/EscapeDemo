@@ -28,7 +28,7 @@ At the same time, She also adjusted the difficulty of the game according to the 
 
 ![73070843-a0db-4cf5-b8ce-2460443848f1](https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/assets/1215/e722096e-25d6-4b78-ae10-73258403edd4)
 
-Qiying borrowed all the required ARDUINO modules from the college and initially wrote the code for them. She then connected the Arduino modules and uploaded the code. After testing, the sensor data was found to be fully functional.
+Qingyi borrowed all the required ARDUINO modules from the college and initially wrote the code for them. She then connected the Arduino modules and uploaded the code. After testing, the sensor data was found to be fully functional.
 
 https://git.arts.ac.uk/24013126/Responsive-Environments-Blog-2024/assets/1218/18f98c62-ab19-431d-894c-fe61e87bce41
 
