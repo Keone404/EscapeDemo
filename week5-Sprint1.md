@@ -20,10 +20,12 @@ For the group project, I combined hardware and software. Specifically, I was res
 Boyang Zhao 24013372
 
 In the group project, I led the game's visual design, creating animations for scoring, victory, and game-over screens, as well as designing the overall aesthetic, including dynamic background "bubbles." I developed scripts for bubble movement, integrated Arduino with Unity for hardware interaction, and debugged and optimised the final demo.
+
 ---
 
 ## Overview & Project Description
 The game is set in a future Earth where cities have extreme environments due to the long-term heat island effect, and the small balls symbolize the last vestiges of life. The city is shrouded in a Blue Energy grid (Bluespace), in which player-controlled balls traverse the desolate landscape in search of an energy source to reset the ecological balance.
+
 ---
 ### Game mechanics
 Control the ball to move, avoid obstacles and pass through complex terrain, collect and reach the end
@@ -63,6 +65,7 @@ Left and right moving obstacles: Interfere with the player's movement path throu
 Rotating obstacles: The rotation of objects causes the player to change the route of thinking and time to stop, increasing the difficulty of the game.
 ![235c3c17-f777-4db4-bdb3-c3799fd4b9ce](https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/assets/1215/34ac4fe3-d055-4e7c-a0eb-9a86e68fd84c)
 ![a606b30a-f1cf-4ecd-983f-20e21e96d31c](https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/assets/1215/9437bd37-ce43-4afc-bd3f-7fbb0d232816)
+
 ---
 
 ## Supplies & Materials
@@ -97,6 +100,7 @@ To make the game feel more complete, we needed more than just the core gameplay 
 
 ## Video Demonstration
 https://git.arts.ac.uk/24004769/Responsive-Environments-Blog-2024/assets/1260/b69105c1-0da2-4244-adc9-1530c102ac6a
+
 ---
 
 ## Final Images
@@ -111,6 +115,7 @@ https://git.arts.ac.uk/24004769/Responsive-Environments-Blog-2024/assets/1260/b6
 The Arduino code for this project is available [here](https://git.arts.ac.uk/24004769/Responsive-Environments-Blog-2024/blob/main/arduino-code/controller.ino).
 ## Link to Unity Files
 https://www.dropbox.com/scl/fi/joxzdzgwdmekzjbyyl93x/Sprint-1.rar?rlkey=gjtrduy1ip4padt4jmftlrqmp&st=kif9pbe5&dl=0
+
 ---
 
 ## Design Justification 
