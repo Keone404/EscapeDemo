@@ -2,7 +2,8 @@
 
 ### Labs
 
-Summarize what you accomplished in the lab exercise this week. Include images
+Practise according to the instructor's guidance during class and continue learning about generative interactive art using Touchdesigner through YouTube tutorial videos.
+![Screenshot 2025-06-08 171237](https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/assets/1215/f6ae777e-7dbe-4f56-95b8-59b83815495b)
 
 ---
 
