@@ -51,5 +51,13 @@ Adjust the rhythm and timbre of the music in real time to
 
 ### Project Development
 
-Include ideas you had this week for your first project 
+
+1.Draw a preliminary sketch and link the music file for testing
+
+<img width="1104" alt="8b342bc39e0ef245ac8dd0ea572fa66" src="https://git.arts.ac.uk/24004769/Responsive-Environments-Blog-2024/assets/1260/b8ec66a9-6012-4373-83b5-35dc6c56cdc8">
+
+<img width="1104" alt="bdc30b4e9015bf235310a8f6b169808" src="https://git.arts.ac.uk/24004769/Responsive-Environments-Blog-2024/assets/1260/7786b7b1-2936-4e8f-91dd-fe1b57332a46">
+
+2.Iterate the pattern and change it by mirroring it
+<img width="1104" alt="bb90e961c399a6f7c668be7373f541a" src="https://git.arts.ac.uk/24004769/Responsive-Environments-Blog-2024/assets/1260/30516ddd-0e8f-4e8a-8a2b-20c26db7fd8d">
 
