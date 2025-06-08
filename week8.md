@@ -3,6 +3,10 @@
 ## Labs
 Systematically learning LeapMotion-related knowledge and watching instructional videos.
 https://en.wikipedia.org/wiki/Leap_Motion
+![Screenshot 2025-06-08 211717](https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/assets/1215/69ed7b11-795c-4435-a046-0812ffeb2636)
+![Screenshot 2025-06-08 211736](https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/assets/1215/5f076dff-022a-4490-a240-8f39db846175)
+![Screenshot 2025-06-08 211616](https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/assets/1215/4b7f196e-362f-4b68-8a8e-6a1031f241e5)
+![Screenshot 2025-06-08 211553](https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/assets/1215/9d2299ca-7b9a-420a-9424-5f48558e3bcd)
 
 ---
 ## Project Development
