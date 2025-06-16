@@ -26,7 +26,7 @@ This solution combines the traditional Mongolian gesture culture, Leap Motion ge
 
 ✅ Cultural connection: Help the elderly maintain a sense of cultural belonging and identity when they are away from their homeland or their illness progresses.
 
-4. Interactive design
+3. Interactive design
 
 Traditional Mongolian gestures Cultural symbol Music therapy feedback Cognitive effect
 Put your hands together and push them up slowly Pray for blessings and respect heaven Trigger the deep bass of the horse-head fiddle Enhance sense of security and reduce anxiety
@@ -35,7 +35,7 @@ Push forward with one hand Bless others Combination of humi sound + wind sound +
 Pat your chest Inner strength and faith Low drum beats + horse hoof sound Provide a sense of rhythm and enhance body coordination
 Wave your hands, like touching the grassland Touch nature and miss your hometown Generate environmental sounds such as wind and flowing water Make patients feel familiar and relieve anxiety
 
-6. Technical implementation
+4. Technical implementation
 
 ① Leap Motion gesture tracking
 
