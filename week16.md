@@ -37,9 +37,7 @@ Then, through a series of scripts such as Item Slot and Inventory, this visual b
 
 * InventoryItemData stores the unique identifier (itemID) of the item, used to link the UI with the 3D entity.
 
-* InventoryItemUI controls the drag-and-drop behaviour of item icons in the backpack UI: generates the corresponding prefab3D when dragging; determines whether to hide the UI based on whether the drag is successful; uses ` 
-
-* ItemSlotUI to determine whether the drag is on the backpack.
+* InventoryItemUI controls the drag-and-drop behaviour of item icons in the backpack UI: generates the corresponding prefab3D when dragging; determines whether to hide the UI based on whether the drag is successful; uses ItemSlotUI to determine whether the drag is on the backpack.
 
 * InventoryManager is used to restore the UI item icon (when the item is dragged back into the backpack).  
 
