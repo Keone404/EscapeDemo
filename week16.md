@@ -14,14 +14,14 @@ fill in with your thoughts
 
 ### Peer Support
 
-fill in with your own summary of what you discussed
+With Qiying's help, we developed this week's content together.
 
 ---
 
 ### Project Development
 After creating the flow scene and setting up the cameras last week, this week my group and I began dividing up the work to create four different interactive scenes.
-Boyang Zhao and I are working on an interactive storage system.
-We designed multiple inhalation ports in the environment - they serve as active areas where objects can be placed. We also created a Canvas to visualize the backpack system, which allows the player to drag and drop objects from the backpack into the scene, and drag them back into the backpack at any time to adjust the storage style.
+
+Qingyi and me are working on an interactive storage system.We designed multiple inhalation ports in the environment - they serve as active areas where objects can be placed. We also created a Canvas to visualize the backpack system, which allows the player to drag and drop objects from the backpack into the scene, and drag them back into the backpack at any time to adjust the storage style.
 
 ![ee1e5d2b452f34b23b02b9246830736](https://git.arts.ac.uk/24013126/Responsive-Environments-Blog-2024/assets/1218/410abab1-423d-42f3-9e92-bff60b057b16)
 
