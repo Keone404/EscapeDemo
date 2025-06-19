@@ -33,16 +33,18 @@ Then, through a series of scripts such as Item Slot and Inventory, this visual b
 
 ![Screenshot 2025-06-19 172427](https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/assets/1215/9735fcca-c916-40df-9edd-53bea882766a)
 
-ItemSlotUI to determine whether the mouse is on the UI backpack slot during drag-and-drop logic.
+` ItemSlotUI to determine whether the mouse is on the UI backpack slot during drag-and-drop logic.
 
-InventoryItemData stores the unique identifier (itemID) of the item, used to link the UI with the 3D entity.
+` InventoryItemData stores the unique identifier (itemID) of the item, used to link the UI with the 3D entity.
 
-InventoryItemUI controls the drag-and-drop behaviour of item icons in the backpack UI: generates the corresponding prefab3D when dragging; determines whether to hide the UI based on whether the drag is successful; uses ItemSlotUI to determine whether the drag is on the backpack.
+` InventoryItemUI controls the drag-and-drop behaviour of item icons in the backpack UI: generates the corresponding prefab3D when dragging; determines whether to hide the UI based on whether the drag is successful; uses ` 
 
-InventoryManager is used to restore the UI item icon (when the item is dragged back into the backpack).  
+` ItemSlotUI to determine whether the drag is on the backpack.
 
-DraggableFromWorld provides drag response events for 3D objects in the 3D scene.  
+` InventoryManager is used to restore the UI item icon (when the item is dragged back into the backpack).  
 
-DraggableObject controls the core 3D drag behaviour of the object.  
+` DraggableFromWorld provides drag response events for 3D objects in the 3D scene.  
 
-InventoryArea marks the component of the ‘backpack area’ collision body.  
+` DraggableObject controls the core 3D drag behaviour of the object.  
+
+` InventoryArea marks the component of the ‘backpack area’ collision body.  
