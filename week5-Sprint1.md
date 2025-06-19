@@ -6,21 +6,21 @@ Bluespace
 
 ## Overview & Project Description
 
-Zijing Zou 24004769
+Boyang Zhao 24013372
 
-I completed the terrain construction of DEMO1/DEMO2/DEMO3 of the game, the parameter setting of the ball, the obstacle code and distribution, the collection code and distribution, the testing and adjustment of the physical system, the design style and music sampling, the Arduino design scheme diagram and the operation logic.
-
-Mingjie Li 24012412
-
-I finished the interaction design and some functions of the game DEMO1/DEMO2/DEMO3. Specifically include: the calculation function and UI design of score and maximum score, the function and UI design of game victory and end, the implementation of acceleration and deceleration function between the ball and the floor, the particle effect of the ball colliding with the obstacles, the different visual effects of win/lose and the scoreboard, the optimisation of the overall code, and the creation of the physical model of the joystick controller.
+>In the group project, I led the game's visual design, creating animations for scoring, victory, and game-over screens, as well as designing the overall aesthetic, including dynamic background "bubbles." I developed scripts for bubble movement, integrated Arduino with Unity for hardware interaction, and debugged and optimised the final demo.
 
 Qingyi Gao 24013126
 
-For the group project, I combined hardware and software. Specifically, I was responsible for modelling the appearance of the joystick controller, developing the Arduino code and reading the orientation data from the BNO055 sensor and then transferring it to Unity via serial communication, while I created the Unity script to receive and interpret the sensor data and translate it into the movement of the ball in the game. Finally I tweaked the overall aesthetics of the game graphics and put together the controller.
+>For the group project, I combined hardware and software. Specifically, I was responsible for modelling the appearance of the joystick controller, developing the Arduino code and reading the orientation data from the BNO055 sensor and then transferring it to Unity via serial communication, while I created the Unity script to receive and interpret the sensor data and translate it into the movement of the ball in the game. Finally I tweaked the overall aesthetics of the game graphics and put together the controller.
 
-Boyang Zhao 24013372
+Zijing Zou 24004769
 
-In the group project, I led the game's visual design, creating animations for scoring, victory, and game-over screens, as well as designing the overall aesthetic, including dynamic background "bubbles." I developed scripts for bubble movement, integrated Arduino with Unity for hardware interaction, and debugged and optimised the final demo.
+>I completed the terrain construction of DEMO1/DEMO2/DEMO3 of the game, the parameter setting of the ball, the obstacle code and distribution, the collection code and distribution, the testing and adjustment of the physical system, the design style and music sampling, the Arduino design scheme diagram and the operation logic.
+
+Mingjie Li 24012412
+
+>I finished the interaction design and some functions of the game DEMO1/DEMO2/DEMO3. Specifically include: the calculation function and UI design of score and maximum score, the function and UI design of game victory and end, the implementation of acceleration and deceleration function between the ball and the floor, the particle effect of the ball colliding with the obstacles, the different visual effects of win/lose and the scoreboard, the optimisation of the overall code, and the creation of the physical model of the joystick controller.
 
 ---
 
