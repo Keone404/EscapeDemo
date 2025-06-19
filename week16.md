@@ -14,7 +14,7 @@ fill in with your thoughts
 
 ### Peer Support
 
-With Qiying's help, we developed this week's content together.
+During the game interaction development process, Qingyi completed the modelling and texturing of all relevant items, as well as the design of the required icons and backpack UI.
 
 ---
 
