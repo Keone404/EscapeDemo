@@ -14,7 +14,7 @@ fill in with your thoughts
 
 ### Peer Support
 
-fill in with your own summary of what you discussed
+We have always wanted to enable the shader to support multi-light rendering, but this exceeded the capabilities of our modified Unlit Shader using HLSL. I had been stuck in the mindset that it was achievable and wasted a lot of time on this. With the help of my team members, I gave up on further developing the shader in this direction and instead focused on debugging the current shader to achieve the best possible results.
 
 ---
 
