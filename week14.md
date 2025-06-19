@@ -34,27 +34,19 @@ fill in with your thoughts
 
 ---
 
-## Peer Support
+## Project Development
 
-Through our research last week, we decided to make a Unity narrative exploration game about surveillance capitalism.
+Through our research last week, we decided to make something about surveillance capitalism.
 
 We had a conversation with Joe, who encouraged our idea and told us that we must think about why we chose Unity as a form of expression and provide more game level settings.
 
-After getting feedback, we realized that the initial concept still leaves a lot to be desired. So this week we got together to discuss how to revise and improve the theme and presentation of the project. The group was very creative, and we decided that the final presentation would be a covert surveillance game, where the scene takes place in a seemingly ordinary room, and the player doesn't realize that he or she has been under surveillance until the very end.
-![77caae8f50993e74e732adb22de6b61](https://git.arts.ac.uk/24013126/Responsive-Environments-Blog-2024/assets/1218/a1a71eb7-f32f-4afb-bd5f-81b4247112f4)
-#### Special perspective
+After getting feedback, we realized that the initial concept still leaves a lot to be desired. So this week we got together to discuss how to revise and improve the theme and presentation of the project. 
+
+Another important aspect of surveillance capitalism is that, after collecting your information, it uses data analysis to determine your habits and promote its products on various online platforms that you can access based on your preferences.
+
+Therefore, we decided to create a Unity game to interact with players, obtain information through their voluntary input, and then use this information to provide players with corresponding feedback.
 
 In order to highlight the sense of surveillance, we adjusted the perspective to surveillance perspective. By looking down and at a specific angle, we emphasize the theme.
-
-#### Interactive game
-
-Another important behavior of surveillance capitalism is that after collecting your information, it will use data analysis to determine your habits, and promote its products based on your preferences on various online platforms that you can access.
-
-So we imagined the behaviors that a person might do after moving into a house, and the information that these behaviors might reveal.
-
-We sorted out these behaviors and set them up as interactive mini-games. 
-
-The player obtains information through autonomous input and gives corresponding feedback.
 
 #### Four scenarios
 
