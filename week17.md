@@ -20,17 +20,17 @@ fill in with your own summary of what you discussed
 
 ### Project Development
 
-This week we started rendering the scene, because in the early stages our team member Zijing Zou rendered a proposal in blender that everyone was happy with, which was to create a flat, two-toned visual effect, similar to a manga or anime style shading effect. So Boyang zhao and I were tasked with replicating this style in Unity.
+This week we started rendering the scene, because in the early stages our team member Zijing Zou rendered a proposal in blender that everyone was happy with, which was to create a flat, two-toned visual effect, similar to a manga or anime style shading effect. So me and Qingyi were tasked with replicating this style in Unity.
 ![598e9b1b2248a689f527ad86e2f7998](https://git.arts.ac.uk/24013126/Responsive-Environments-Blog-2024/assets/1218/61e4f90d-6407-4fa6-b5da-c918fdbb3a44)
 
 
 Since the early rendering diagrams were completed using Blender's built-in pipeline, directly porting them to Unity did not produce good results. Therefore, we plan to use URP to recreate a shader to mimic the artistic expression of the scene in Blender's shader.
 
-Because I am currently learning URP Shader Graph, we plan to use URP to create new shaders.
+Because I am currently learning URP Shader Graph, me and Qingyi plan to use URP to create new shaders.
 
-I used an Unlit Shader Graph and wrote HLSL code with the help of ChatGPT to obtain the direction, colour, attenuation, and shadow information of the main light source for lighting calculations in the shader to achieve the desired toon rendering, hard-edged shadows, stylised effects, etc.
+We used an Unlit Shader Graph and wrote HLSL code with the help of ChatGPT to obtain the direction, colour, attenuation, and shadow information of the main light source for lighting calculations in the shader to achieve the desired toon rendering, hard-edged shadows, stylised effects, etc.
 
-Then I started creating our own Shader Graph, as shown in the image, which mainly implements the following functions:
+Then we started creating our own Shader Graph, as shown in the image, which mainly implements the following functions:
 Main Colour controls the base surface colour;
 Uses the direction of the main light to determine hard-edged shadows;
 Adds rim light/reflection;
