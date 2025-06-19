@@ -16,7 +16,7 @@ Click the links below to read through.
 
 [Week 4](week4.md)
 
-**[Week 5 - Sprint 1](week5-sprint1.md)**
+**[Week 5 - Sprint 1](week5-Sprint1.md)**
 
 [Week 6](week6.md)
 
