@@ -11,15 +11,19 @@ Providing music interactive healing experience performances for Mongolian elderl
 
 Combining Mongolian traditional gesture culture, Leap Motion gesture tracking technology and TouchDesigner's music generation capabilities to establish a gesture-based, multi-sensory music healing system. The system aims to evoke familiar Mongolian music pattern elements such as horse-head fiddle, Hoomii, Mongolian drums and natural soundscapes through specific gestures, thereby activating memories, regulating emotions and maintaining cultural belonging.
 
-✅ Activate memory: Through familiar melodies and timbres, the elderly can recall their grassland life and promote brain activity.
+Activate memory: Through familiar melodies and timbres, the elderly can recall their grassland life and promote brain activity.
 
-✅ Emotional stability: The soothing effect of the unique low-frequency resonance in Mongolian music (such as Humming) can be used to reduce anxiety and stabilize emotions.
+Emotional stability: The soothing effect of the unique low-frequency resonance in Mongolian music (such as Humming) can be used to reduce anxiety and stabilize emotions.
 
-✅ Enhance interactivity: Through simplified and intuitive gesture operations, patients are encouraged to actively participate, improve their attention and willingness to communicate.
+Enhance interactivity: Through simplified and intuitive gesture operations, patients are encouraged to actively participate, improve their attention and willingness to communicate.
 
-✅ Strengthen cultural connections: Help patients maintain cultural identity and sense of belonging in an environment of cognitive decline or far away from home.
+Strengthen cultural connections: Help patients maintain cultural identity and sense of belonging in an environment of cognitive decline or far away from home.
+
+### contribution to the project
+I configured four distinct gesture recognition methods, linking Leap Motion input to scene transitions. I combined gestures, visual patterns, and audio into integrated interaction files.
 
 ---
+
 ## Supplies & Materials
 
 ### Components Used:  
@@ -152,19 +156,19 @@ Use math functions to analyze music data and assign it to noise
 
 ### 6. Design gesture
 ### 🐎 1. Whip Hand ✕ Horsehair Strings
-🎯 Cultural logic: "Whip Hand" symbolizes the lifestyle of horse herding peoples, and is common in daily life such as riding, grazing, and going to war.
+>Cultural logic: "Whip Hand" symbolizes the lifestyle of horse herding peoples, and is common in daily life such as riding, grazing, and going to war.
 
 The strings come from the horse-head fiddle made of horsetail, which is inseparable from the life of herders.
 
-🤝 Body-sound connection: The hand shape holding the whip simulates the preparation action of playing the strings, creating a visual and intuitive association.
+>Body-sound connection: The hand shape holding the whip simulates the preparation action of playing the strings, creating a visual and intuitive association.
 
 This gesture triggers the sound of the strings sliding, enhancing the perception of "I am controlling the music".
 
-🧠 Cognitive activation: The elderly associate the familiar action of "holding the whip" with nomadic life and youth.
+>Cognitive activation: The elderly associate the familiar action of "holding the whip" with nomadic life and youth.
 
 The sound of the piano stimulates their memory nodes of rituals, weddings, riding and other situations.
 
-💚 Emotional healing: The high frequency and glissando of the strings have a sense of lightness and fluidity, which helps to relieve heavy emotions and evoke a sense of freedom and galloping.
+>Emotional healing: The high frequency and glissando of the strings have a sense of lightness and fluidity, which helps to relieve heavy emotions and evoke a sense of freedom and galloping.
 
 ---
 
