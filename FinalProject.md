@@ -5,7 +5,7 @@
 
 Team Members: Boyang Zhao, Qingyi Gao, Zijing Zou, Mingjie Li
 
-Platform: Unity (3D & UI Interaction)
+Platform: Unity 3D
 
 Theme: Surveillance Capitalism, Algorithmic Control, Behavioral Modeling
 
