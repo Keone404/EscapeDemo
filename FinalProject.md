@@ -3,7 +3,7 @@
 
 <img width="962" alt="截屏2025-06-17 23 18 29" src="https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/4653f32d-766b-4530-b1bf-79a9637d88af">
 
-Team Members: Zijing Zou, Mingjie Li, Qingyi Gao, Boyang Zhao
+Team Members: Boyang Zhao, Qingyi Gao, Zijing Zou, Mingjie Li
 
 Platform: Unity (3D & UI Interaction)
 
