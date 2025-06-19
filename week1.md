@@ -27,6 +27,8 @@ In the final scene, there is a series of puzzles, such as spot the difference an
 
 ![Screenshot 2025-06-16 202449](https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/assets/1215/01d31bee-4e86-46a5-ab30-98a188c559cd)
 
+We created many interesting and uninteresting cards to simulate various random stories during the expedition, trying to create as many variables as possible on the field.
+[Event_Card.xlsx](https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/files/275/Event_Card.xlsx)
 
 After some simple testing by fellow players, we identified some issues with the current game. First, the game is very long, but the story is not interesting enough to sustain such a long playing time. Perhaps, given the current content, shortening the game would be a good way to improve it.
 
@@ -39,10 +41,6 @@ After some simple testing by fellow players, we identified some issues with the 
 Games serve as a rehearsal for life for players. Players of competitive board games particularly enjoy the process of collecting victory resources through various means, which includes both competing against the game designer (game mechanics) and engaging in strategic battles with other players. To enhance this experience, we designed the key to the game's endpoint—the ‘key’—to be unique to each scene, with only the third scene offering multiple keys. This encourages players to form alliances, either attacking those who already possess keys or constantly courting those with multiple keys in hopes of obtaining one.
 
 In terms of acquiring other resources, I realise that the essence of the game lies in balancing freedom and structure. Players need meaningful choices and clear rules. Uncertainty can add excitement, but too much randomness makes the game feel unfair, while too much structure makes it boring. Once this balance is achieved, skilled players will see themselves as skilled, while others will attribute their success to luck. Failed players will view their losses as bad luck and yearn to prove themselves in the next round. It is this psychological journey that gradually draws players into the game and brings them joy.
-
-We created many interesting and uninteresting cards to simulate various random stories during the expedition, trying to create as many variables as possible on the field.
-[Event_Card.xlsx](https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/files/275/Event_Card.xlsx)
-
 
 ## These are the ideas it gave me about games
 
