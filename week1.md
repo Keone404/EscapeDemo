@@ -25,6 +25,14 @@ Players must face different challenges across four scenarios, with the order of 
 🏛 Ancient Ruin – After entering, players must use the keys they obtained earlier to access the final scene.
 In the final scene, there is a series of puzzles, such as spot the difference and jigsaw puzzles. All players start solving the puzzles at the same time. Players with more keys can reduce the number of puzzles they need to solve. The player who solves the puzzles the fastest receives 10 victory points, followed by 8, 6, 3, and 1. The sixth place player receives no victory points.
 
+![Screenshot 2025-06-16 202449](https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/assets/1215/01d31bee-4e86-46a5-ab30-98a188c559cd)
+
+
+After some simple testing by fellow players, we identified some issues with the current game. First, the game is very long, but the story is not interesting enough to sustain such a long playing time. Perhaps, given the current content, shortening the game would be a good way to improve it.
+
+![b68c141dda7a170898c056364678fa7](https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/assets/1215/52f26a05-e423-46ca-af11-aae1dc2e4695)
+![d1bb5f8d0c04c3f01e1c1b8ef01ba0a](https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/assets/1215/cc67d5ef-3135-4c6d-bc04-8b79e0db71c0)
+
 
 ## These are the things it made me think about games in general:
 
