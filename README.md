@@ -46,9 +46,7 @@ Click the links below to read through.
 
 [Week 18](week18.md)
 
-[Week 19](week19.md)
-
-**[Final Project](FinalProject.md)**
+**[Week 19 - Final Project](FinalProject.md)**
 
 
 
