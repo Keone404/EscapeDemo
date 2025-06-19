@@ -155,7 +155,7 @@ Use math functions to analyze music data and assign it to noise
 <img width="1000" alt="42fe0bb0bb927fee23eeef451a76a3c" src="https://git.arts.ac.uk/24004769/Responsive-Environments-Blog-2024/assets/1260/51eb387e-9815-4437-bac8-00fedd4d11d9">
 
 ### 6. Design gesture
-### ` 1. Whip Hand ✕ Horsehair Strings
+#### * 1. Whip Hand ✕ Horsehair Strings
 Cultural logic: 
 
 >"Whip Hand" symbolizes the lifestyle of horse herding peoples, and is common in daily life such as riding, grazing, and going to war.
@@ -180,7 +180,7 @@ Emotional healing:
 
 ---
 
-### ` 2. Hollow Fist ✕ Khoomei Throat Singing
+#### * 2. Hollow Fist ✕ Khoomei Throat Singing
 Cultural Logic:
 >Hollow fist is a restrained and deep posture in Mongolian dance and etiquette, symbolizing restraint and awe.
 
@@ -203,7 +203,7 @@ Emotional Healing:
 
 ---
 
-### ` 3. Hands on hips ✕ Long-tune melody of horse-head fiddle
+#### * 3. Hands on hips ✕ Long-tune melody of horse-head fiddle
 Cultural logic:
 >Hands on hips is a typical posture of Mongolian women, often seen in solemnities, celebrations, and song and dance performances.
 
@@ -226,7 +226,7 @@ Emotional healing:
 
 ---
 
-### ` 4. Natural Palm ✕ Mongolian Drum (Rhythm + Natural Environment Sound)
+#### * 4. Natural Palm ✕ Mongolian Drum (Rhythm + Natural Environment Sound)
 Cultural Logic:
 >"Natural Palm" is a gesture of welcoming guests, praying, and touching nature, emphasizing openness and tolerance.
 
