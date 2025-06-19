@@ -60,10 +60,10 @@ Design pattern and color specifications based on Mongolian traditional patterns
 
 #### Reference
 
-![图案](https://git.arts.ac.uk/24004769/Responsive-Environments-Blog-2024/assets/1260/73f98e42-e9ea-4d29-9cce-03bffaadaccf)
+>(https://git.arts.ac.uk/24004769/Responsive-Environments-Blog-2024/assets/1260/73f98e42-e9ea-4d29-9cce-03bffaadaccf)
 
 #### Design Specifications
-![画板 5](https://git.arts.ac.uk/24004769/Responsive-Environments-Blog-2024/assets/1260/c6691efd-ee2e-46ec-bab0-9b2b5b465d64)
+>(https://git.arts.ac.uk/24004769/Responsive-Environments-Blog-2024/assets/1260/c6691efd-ee2e-46ec-bab0-9b2b5b465d64)
 
 ### 2. Visualize pattern with Touchdesigner
 <img width="1000" alt="fa6a52f797ca277ba4b5ead1effa171" src="https://git.arts.ac.uk/24004769/Responsive-Environments-Blog-2024/assets/1260/ba8f11a2-b792-4f98-96d6-a16e4c6f4e6e">
@@ -155,89 +155,97 @@ Use math functions to analyze music data and assign it to noise
 <img width="1000" alt="42fe0bb0bb927fee23eeef451a76a3c" src="https://git.arts.ac.uk/24004769/Responsive-Environments-Blog-2024/assets/1260/51eb387e-9815-4437-bac8-00fedd4d11d9">
 
 ### 6. Design gesture
-### 🐎 1. Whip Hand ✕ Horsehair Strings
->Cultural logic: "Whip Hand" symbolizes the lifestyle of horse herding peoples, and is common in daily life such as riding, grazing, and going to war.
+### ` 1. Whip Hand ✕ Horsehair Strings
+Cultural logic: 
 
-The strings come from the horse-head fiddle made of horsetail, which is inseparable from the life of herders.
+>"Whip Hand" symbolizes the lifestyle of horse herding peoples, and is common in daily life such as riding, grazing, and going to war.
 
->Body-sound connection: The hand shape holding the whip simulates the preparation action of playing the strings, creating a visual and intuitive association.
+>The strings come from the horse-head fiddle made of horsetail, which is inseparable from the life of herders.
 
-This gesture triggers the sound of the strings sliding, enhancing the perception of "I am controlling the music".
+Body-sound connection:
 
->Cognitive activation: The elderly associate the familiar action of "holding the whip" with nomadic life and youth.
+>The hand shape holding the whip simulates the preparation action of playing the strings, creating a visual and intuitive association.
 
-The sound of the piano stimulates their memory nodes of rituals, weddings, riding and other situations.
+>This gesture triggers the sound of the strings sliding, enhancing the perception of "I am controlling the music".
 
->Emotional healing: The high frequency and glissando of the strings have a sense of lightness and fluidity, which helps to relieve heavy emotions and evoke a sense of freedom and galloping.
+Cognitive activation: 
 
----
+>The elderly associate the familiar action of "holding the whip" with nomadic life and youth.
 
-### 🌌 2. Hollow Fist ✕ Khoomei Throat Singing
-🎯 Cultural Logic:
-Hollow fist is a restrained and deep posture in Mongolian dance and etiquette, symbolizing restraint and awe.
+>The sound of the piano stimulates their memory nodes of rituals, weddings, riding and other situations.
 
-Khoomei is a highly resonant throat art, derived from the connection between man, nature and heaven and earth.
+Emotional healing:
 
-🤝 Body-sound connection:
-The fist is empty, symbolizing **"storing energy and reverberation"**, which corresponds to the structure of throat resonance.
-
-The triggering method is also suitable for low-frequency vibration feedback, emphasizing the synchronization of body and sound waves.
-
-🧠 Cognitive Activation:
-Khoomei is often used in rituals or ancestor worship, and the elderly have deep cultural memories of this timbre.
-
-It can stimulate the emotional memory area and inspire respect, solemnity, and a sense of belonging.
-
-💚 Emotional Healing:
-The low-frequency resonance of Khoomei can produce a sense of vibration inside the body, which helps to stabilize the heart rate and reduce anxiety.
-
-Hollow fist also avoids excessive gestures, which is suitable for users with cognitive impairment to perform naturally.
+>The high frequency and glissando of the strings have a sense of lightness and fluidity, which helps to relieve heavy emotions and evoke a sense of freedom and galloping.
 
 ---
 
-### 🌸 3. Hands on hips ✕ Long-tune melody of horse-head fiddle
-🎯 Cultural logic:
-Hands on hips is a typical posture of Mongolian women, often seen in solemnities, celebrations, and song and dance performances.
+### ` 2. Hollow Fist ✕ Khoomei Throat Singing
+Cultural Logic:
+>Hollow fist is a restrained and deep posture in Mongolian dance and etiquette, symbolizing restraint and awe.
 
-The horse-head fiddle is the symbol of the strongest national emotions, closely related to motherhood, grasslands, and emotional memories.
+>Khoomei is a highly resonant throat art, derived from the connection between man, nature and heaven and earth.
 
-🤝 Body-sound connection:
-The outstretched arms are stable and open, suitable for triggering continuous long notes and slow melodies.
+Body-sound connection:
+>The fist is empty, symbolizing **"storing energy and reverberation"**, which corresponds to the structure of throat resonance.
 
-Paired with long-tune fragments of horse-head fiddle, such as "Distant Mother", it is gentle and powerful.
+>The triggering method is also suitable for low-frequency vibration feedback, emphasizing the synchronization of body and sound waves.
 
-🧠 Cognitive activation:
-Female users may recall weddings, festivals, and performance memories of girlhood through this posture.
+Cognitive Activation:
+>Khoomei is often used in rituals or ancestor worship, and the elderly have deep cultural memories of this timbre.
 
-The corresponding timbre helps to strengthen gender identity and self-worth.
+>It can stimulate the emotional memory area and inspire respect, solemnity, and a sense of belonging.
 
-💚 Emotional healing:
-Long-tune slow rhythm, wide range, and free melody help to soothe emotions and awaken memories.
+Emotional Healing:
+>The low-frequency resonance of Khoomei can produce a sense of vibration inside the body, which helps to stabilize the heart rate and reduce anxiety.
 
-Putting your hands on your hips is also a stable standing action, which strengthens the sense of self-control.
+>Hollow fist also avoids excessive gestures, which is suitable for users with cognitive impairment to perform naturally.
 
 ---
 
-### 🌿 4. Natural Palm ✕ Mongolian Drum (Rhythm + Natural Environment Sound)
-🎯 Cultural Logic:
-"Natural Palm" is a gesture of welcoming guests, praying, and touching nature, emphasizing openness and tolerance.
+### ` 3. Hands on hips ✕ Long-tune melody of horse-head fiddle
+Cultural logic:
+>Hands on hips is a typical posture of Mongolian women, often seen in solemnities, celebrations, and song and dance performances.
 
-Mongolian drums are used for war dances and sacrifices, with a strong sense of rhythm, and are often combined with natural sound effects (wind, horse hooves, flowing water).
+>The horse-head fiddle is the symbol of the strongest national emotions, closely related to motherhood, grasslands, and emotional memories.
 
-🤝 Body-sound connection:
-Opening the palm is a gesture of accepting and touching the earth, symbolizing the connection with heaven and earth.
+Body-sound connection:
+>The outstretched arms are stable and open, suitable for triggering continuous long notes and slow melodies.
 
-When the Mongolian drum is triggered, the sound of wind, birdsong, and grassland echoes can be generated synchronously to create an immersive feeling.
+>Paired with long-tune fragments of horse-head fiddle, such as "Distant Mother", it is gentle and powerful.
 
-🧠 Cognitive Activation:
-The rhythm of the drum can help patients locate their physical presence and promote the synchronization of body rhythm and nerves.
+Cognitive activation:
+>Female users may recall weddings, festivals, and performance memories of girlhood through this posture.
 
-Natural sounds mobilize sensory associations, allowing them to recall the environment they have lived in and feel safe.
+>The corresponding timbre helps to strengthen gender identity and self-worth.
 
-💚 Emotional Healing:
-Rhythmic sounds combined with natural environment can relieve anxiety and rebuild a sense of direction and presence.
+Emotional healing:
+>Long-tune slow rhythm, wide range, and free melody help to soothe emotions and awaken memories.
 
-It has a potential intervention effect on loneliness symptoms and agitated behavior.
+>Putting your hands on your hips is also a stable standing action, which strengthens the sense of self-control.
+
+---
+
+### ` 4. Natural Palm ✕ Mongolian Drum (Rhythm + Natural Environment Sound)
+Cultural Logic:
+>"Natural Palm" is a gesture of welcoming guests, praying, and touching nature, emphasizing openness and tolerance.
+
+>Mongolian drums are used for war dances and sacrifices, with a strong sense of rhythm, and are often combined with natural sound effects (wind, horse hooves, flowing water).
+
+Body-sound connection:
+>Opening the palm is a gesture of accepting and touching the earth, symbolizing the connection with heaven and earth.
+
+>When the Mongolian drum is triggered, the sound of wind, birdsong, and grassland echoes can be generated synchronously to create an immersive feeling.
+
+Cognitive Activation:
+>The rhythm of the drum can help patients locate their physical presence and promote the synchronization of body rhythm and nerves.
+
+>Natural sounds mobilize sensory associations, allowing them to recall the environment they have lived in and feel safe.
+
+Emotional Healing:
+>Rhythmic sounds combined with natural environment can relieve anxiety and rebuild a sense of direction and presence.
+
+>It has a potential intervention effect on loneliness symptoms and agitated behavior.
 
 ![hand](https://git.arts.ac.uk/24004769/Responsive-Environments-Blog-2024/assets/1260/dd8e2083-190b-4a30-967f-8f415381c81b)
 
