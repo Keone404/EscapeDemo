@@ -7,29 +7,21 @@ Team Members: Boyang Zhao, Qingyi Gao, Zijing Zou, Mingjie Li
 
 Platform: Unity 3D
 
-Theme: Surveillance Capitalism, Algorithmic Control, Behavioral Modeling
-
-Format: Interactive narrative exploration game
-
 ---
 
 ## Overview & Project Description
 
 ### Project Introduction
 
-Sanctuary is an immersive narrative-driven exploration game that critiques the hidden mechanisms of surveillance capitalism through seemingly mundane daily interactions. Players step into the shoes of a new tenant moving into an ordinary house. However, every action they take—from unpacking luggage to scrolling through social media—is monitored, analyzed, and used to reshape the environment to their inferred preferences. The home becomes a subtle algorithmic trap.
+Sanctuary is an immersive narrative exploration game that critiques the subtle workings of surveillance capitalism through everyday digital life.
 
+Players step into the role of a new tenant in an ordinary rental house. At first glance, the setting feels private and familiar—checking messages, clicking ads, unpacking belongings, or scrolling through social media. However, every interaction is silently recorded, analyzed, and used to tailor the environment in real time. What appears to be a neutral domestic space soon reveals itself as a finely tuned system of algorithmic manipulation.
 
-![8debcd77817b8bb943dfabec95e81ebc](https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/0775994d-3abe-426a-b3a1-1ecc4312304c)
+![1197ee38a09a8c45f9304b20be120ff](https://git.arts.ac.uk/24004769/Responsive-Environments-Blog-2024/assets/1260/4fce1b6f-b6d7-4a4b-afc5-97778d993539)
 
+As the game unfolds, the player’s choices—whether to open the camera, accept recommendations, or even pause on a certain screen—are continuously monitored. Emotional fluctuations, preferences, and behaviors are captured and modeled. The home, once a symbol of safety, transforms into a data-harvesting apparatus.
 
-The game integrates elements such as activities, social media, preferences, and facial information in modern life, collects information through interactive functions for dynamic feedback, and constructs a virtual world where information is collected and the environment is changed under surveillance. When the curtains are opened, the player realizes that he has already been under "surveillance", everything he sees is controlled, and everything he does is recorded.
-
-
-<img width="1490" alt="截屏2025-06-18 00 12 16" src="https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/d31776a5-f808-4094-9539-d831a85a648f">
-
-
-Eventually, players realize they are not a free resident—but a subject of constant observation and behavioral manipulation.
+Beneath its mundane surface, Sanctuary exposes a deeper narrative: the player is not just being watched—they are being shaped. Their identity becomes a "transparent personality specimen," sculpted by a system that trades in attention, emotion, and prediction. The rental space is not a sanctuary, but a panopticon. The tenant is not a person, but a product.
 
 ### Thematic Core: Surveillance Capitalism
 
