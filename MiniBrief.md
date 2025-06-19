@@ -1,5 +1,5 @@
 ## MiniBrief Presentation
-This week we designed a process solution based on the existing buildings in Oxford and the wind monitoring system. I was responsible for the preliminary research, solution inspiration and presentation.
+This week, we designed a process solution based on Oxford's existing building and wind monitoring systems. I was responsible for the solution design and presentation.
 
 <img width="880" alt="1" src="https://git.arts.ac.uk/24004769/Responsive-Environments-Blog-2024/assets/1260/0b34a288-e04d-4b2e-98d9-237ab7fd0aab">
 <img width="880" alt="2" src="https://git.arts.ac.uk/24004769/Responsive-Environments-Blog-2024/assets/1260/cdfdafd0-9a15-4d68-b3c4-2522815e24b1">
