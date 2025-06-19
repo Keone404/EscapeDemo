@@ -48,7 +48,7 @@ Click the links below to read through.
 
 [Week 19](week19.md)
 
-[Final Project](FinalProject.md)
+**[Final Project](FinalProject.md)**
 
 
 
