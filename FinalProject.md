@@ -3,9 +3,11 @@
 
 <img width="962" alt="截屏2025-06-17 23 18 29" src="https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/4653f32d-766b-4530-b1bf-79a9637d88af">
 
-Team Members: Boyang Zhao, Qingyi Gao, Zijing Zou, Mingjie Li
-
-Platform: Unity 3D
+Team Members: 
+>Boyang Zhao 24013372
+>Qingyi Gao 24013126
+>Zijing Zou 2400476
+>Mingjie Li 24012412
 
 ---
 
@@ -23,15 +25,7 @@ As the game unfolds, the player’s choices—whether to open the camera, accept
 
 Beneath its mundane surface, Sanctuary exposes a deeper narrative: the player is not just being watched—they are being shaped. Their identity becomes a "transparent personality specimen," sculpted by a system that trades in attention, emotion, and prediction. The rental space is not a sanctuary, but a panopticon. The tenant is not a person, but a product.
 
-### Thematic Core: Surveillance Capitalism
-
-I think surveillance capitalism collects and analyzes user behavior data, predicts and manipulates user behavior to make profits. User data is transformed into commodities, and platforms use algorithms to make personalized recommendations, secretly guiding user choices, resulting in information power inequality. User privacy is violated, and the right to make independent decisions is weakened.Our main points of convergence in the game are:
-
-1.Choice as Illusion: Game missions give players options that appear free but are algorithmically driven paths.
-
-2.Behavioral Modeling: Every action—from liking a video to organizing objects—feeds into a profiling system that reshapes the game world.
-
-3.Awakening Mechanism: Only at the climax (power restored, curtain opened) do players realize the room is a simulated prison, not a home.
+**Theme: Surveillance Capitalism, Algorithmic Control, Behavioral Modeling**
 
 ---
 
@@ -39,9 +33,9 @@ I think surveillance capitalism collects and analyzes user behavior data, predic
 
 ### Technology Used:
 
-1.Engine: Unity
+1.Engine: Unity 3D
 
-2.Graphics system: URP + Shader Graph/Handwritten Shader/Blender
+2.Graphics system: URP + Shader Graph/HLSL/Blender
 
 3.Audio system: AudioMixer + Reactive sound effect
 
@@ -49,7 +43,7 @@ I think surveillance capitalism collects and analyzes user behavior data, predic
 
 5.Technical Implementation Path
 
-① Model in blender and export it for rendering in unity
+① Model in Blender, then create shaders and render in Unity.
 
 ![0e6c0cd6-6bd4-4609-9a1c-29357698aef2](https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/1500be2e-82a1-4b89-a500-06a42c139307)
 
@@ -57,7 +51,7 @@ I think surveillance capitalism collects and analyzes user behavior data, predic
 
 ![76a3b66c-6482-4bc8-bf23-074bae873f50](https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/e86ea29e-4d2b-4cbe-a373-55643bea87ff)
 
-③ Complete the game interaction with Unity and design the algorithm
+③ Use Unity to build game scenes, complete gameplay interaction production, and design algorithms.
 
 ![a665b9bf-37c6-4a7d-a989-82463c0d6451](https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/c7ab8286-2d6f-4a4e-b7af-64ff454d295f)
 
@@ -75,60 +69,7 @@ The core focus of this project is "seemingly free behavior but actually manipula
 
 ### Phone Interaction System & Core Mechanics
 
-1.Designed and implemented the FaceID unlock interaction, using animation and mock camera capture to simulate facial recognition, with the player’s face dynamically displayed in in-game photo frames as a metaphor for passive surveillance.
-
-
-<img width="959" alt="截屏2025-06-18 00 44 49" src="https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/95fcf663-77ee-4a89-8dca-4c2614a1fde4">
-
-<img width="926" alt="截屏2025-06-18 00 57 41" src="https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/c26ca0cc-e2a9-44c9-a3c6-f594bd311cfa">
-
-
-2.Developed a fully functional food ordering system inside the in-game smartphone UI, where player taste preferences affect the environment (e.g., fridge contents), illustrating how behavior feeds into environmental feedback loops.
-
-
-<img width="926" alt="截屏2025-06-18 01 01 49" src="https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/25b18b2b-1735-46c0-8263-125140e1ddd2">
-
-<img width="941" alt="截屏2025-06-18 00 52 34" src="https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/29f4a0a5-e101-48a3-ba44-baf87172137f">
-
-
-3.Created a “Like → TV program change” logic, where liking Instagram-style videos triggers real-time updates on the room's TV content, enhanced with a transitional splash screen that foreshadows system instability.
-
-
-<img width="941" alt="截屏2025-06-18 00 53 11" src="https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/5a0fc96a-93b2-4241-aab4-3ecc26191a25">
-
-<img width="1145" alt="截屏2025-06-18 01 25 06" src="https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/c4b15e67-479f-4292-b56e-13cd0c506daf">
-
-
-### UI Design & Flow Control
-
-1.Built and organized mobile app UI pages, including the home screen, food ordering interface, payment pop-up, and order confirmation panel.
-
-
-<img width="937" alt="截屏2025-06-18 00 46 58" src="https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/59f391b6-374b-4f2d-9244-9eba7a110d3f">
-
-<img width="937" alt="截屏2025-06-18 00 48 15" src="https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/4949bdd5-0fc8-48d6-985b-af6689f072de">
-
-
-2.Independently separated the "So Quickly" feedback pop-up into a standalone canvas and managed its display timing to follow the completion of key tasks.
-
-3.Used Unity UI components (Canvas, Button, Image, Animator) and C# scripts to control transitions, visibility, and user interaction logic.
-
-
-<img width="937" alt="截屏2025-06-18 00 45 46" src="https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/0a5e4f74-c4d4-4124-83cb-270cf2af85c4">
-
-<img width="937" alt="截屏2025-06-18 00 46 58" src="https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/4989d615-584e-4b39-ba40-b3c7850a4fe2">
-
-<img width="926" alt="截屏2025-06-18 01 23 54" src="https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/14bab86c-945c-4def-a71a-93f7dce17a46">
-
-
-
-### Technical Implementation
-
-1.Used WebCamTexture and RenderTexture to capture and map the player's photo onto in-game objects dynamically.
-
-2.Controlled animation-triggered UI transitions, such as triggering the smartphone model zoom-in after the character sits down.
-
-3.Implemented responsive UI and feedback mechanisms based on player behavior, including object state changes, food type recognition, and real-time environmental updates.
+I participated in concept development, game mechanics design, and art style establishment. I used Unity to build the main interaction logic and implemented stylised rendering effects through Shader Graph to ensure visual consistency with the game theme. I was responsible for the complete design and development of the puzzle game in Scene 1 and assisted in completing the power failure interaction section in Scene 4. I created the player controller and item interaction system, continuously optimising operational smoothness and system stability based on requirements. I also integrated engineering files submitted by team members, standardised resource structures, resolved version conflicts and compatibility issues, and ensured the project ran smoothly. Tools used included Unity 3D, Shader Graph, Animator, and Visual Studio. (Detailed work content can be found in the weekly markdown files.)
 
 ---
 ## Process
@@ -502,44 +443,40 @@ https://www.dropbox.com/scl/fi/mtbdxk71ua268p2s4fv5d/Project_SC.rar?rlkey=01oxav
 ## User Testing Summary (5 Participants)
 
 We invited 5 users to test the game and used the Think-Aloud Protocol to observe their reactions and thoughts:
+Participants: 5 individuals
+Format: Think-aloud protocol + post-play survey + behavioral observation
+Duration: 5 minutes per participant
+Demographics:
 
-1. Gameplay vs. Critical Thinking
+### Age range: 21–29
+All participants are regular social media users
+3 had prior experience with narrative/indie games, 2 had little to no gaming background
 
-Most users felt that the interactions (ordering food, liking videos, browsing the phone) were smooth, but the gameplay was too linear and predictable, lacking depth for further exploration.
-
-2. Usability Issues
-
-Some users accidentally walked the character out of the fixed camera view and couldn’t figure out how to return, which disrupted immersion.
-
-
-3. Understanding the Metaphor
-
-Most players understood the core idea: that actions like ordering and liking are being tracked and reflected in the environment.
-
-However, 2 users misunderstood the game as a "futuristic smart home simulator", missing the intended critique of surveillance capitalism.
-
-Revision Plan
+### 1. Testing Goals
+Assess players’ awareness of surveillance mechanics and emotional response
+Evaluate the effectiveness of visual style (red-black color + collage UI) in creating tension
+Test whether players understand the game’s narrative metaphors and system design
+Observe player behavior under different interaction paths
 
 
-Based on the testing, we propose the following revisions:
+### Key finding
+| Theme                       | Findings                                                                                                                                                                                                  |
+| --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Surveillance Awareness**  | All participants reported a strong sense of being monitored by mid-game, especially when the system “predicted” their actions. Two described it as “feeling watched.”                                     |
+| **Visual & UI Feedback**    | The red-black collage UI was described as “anxious but effective” by 4 out of 5; one found the typography overwhelming. Overall, it created a sense of information overload.                              |
+| **Mechanics Understanding** | 3 participants clearly understood the prediction/recommendation as algorithmic control; 2 initially mistook it as game guidance until later in the experience.                                            |
+| **Narrative & Ending**      | Most players felt “trapped” or “like a test subject” at the end, recognizing the lack of escape as a metaphor for platform entrapment.                                                                    |
+| **Emotional Reaction**      | Interestingly, all participants attempted to “resist” the system in the late stages (skipping choices, denying permissions), but the system’s inevitable prediction led to frustration and powerlessness. |
 
-### Enhance Gameplay Depth & “False Freedom”
+### Quantitative Summary
+| Dimension                                 | Avg. Score |
+| ----------------------------------------- | ---------- |
+| Feeling of being surveilled               | 4.6        |
+| Emotional impact of visual style          | 4.4        |
+| Clarity of gameplay mechanics             | 3.8        |
+| Clarity of metaphor & critical message    | 4.2        |
+| Triggered reflection on real digital life | 4.7        |
 
-1.Add more fake choices where outcomes are the same, highlighting the illusion of freedom.
-
-2.Allow players to repeat behaviors (e.g. liking similar videos) and simulate an algorithmic echo chamber.
-
-### Improve Usability
-
-1.Add visual borders or arrows to show the camera limits, and include a mini-map or direction indicator.
-
-2.Strengthen UI feedback with clearer transitions and animations—for example, after payment, show a success cue and sound.
-
-### Strengthen the Metaphor
-
-1.Add inner monologue or small comments like: “Do I really like this? Or was I supposed to?”
-
-3.Include ironic or satirical messages on TVs, fridges, or phones such as “Preference synced” or “Profile updated.”
 
 ![WechatIMG3067](https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/ae2effca-26c7-4085-96f8-4f37f87b7939)
 
@@ -549,34 +486,37 @@ Based on the testing, we propose the following revisions:
 
 ![WechatIMG3068](https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/2a47939c-1d46-486b-9391-5de002d2feea)
 
+### Improvement and enhancement
+In response to the conditions of the light source within the scene, to prevent it from affecting the feedback object, the task pace needs to be slowed down and detailed, the interaction content should be more abundant, the level of discussion on surveillance capitalism should be reduced, the text should be decreased, the player operation process should be shortened, and sound effects should be added to make the game more vivid. Opening the curtain at the end is rather abrupt, and a plot reminder should be placed in advance to draw the curtain
+
 ---
 
 ## ChatGPT 
 
-I use chatgpt when writing some scripts and fixing some unity bugs.
+When I was trying to make my shader support multi-light rendering, I used ChatGPT for help, including suggestions, troubleshooting, and code modifications.
 
-https://chatgpt.com/c/683f3013-0a74-800c-90e6-557bdb965a68
+[https://chatgpt.com/c/683f3013-0a74-800c-90e6-557bdb965a68](https://chatgpt.com/share/68546304-4040-8013-b423-0381c556312b)
 
 ---
 ## Sprint1 & Sprint2
 
-https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/blob/main/week5-Sprint1.md
-https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/blob/main/week10-Sprint2.md
+https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/blob/main/week5-Sprint1.md
+https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/blob/main/week10-Sprint2.md
 
 ---
 ## lab 3
 
 1.
-https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/blob/main/week1.md
+https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/blob/main/week4.md
 
-Although the game in the first week was just a simple tabletop game, our team at that time had a very comprehensive idea from the game story to the concept discussion, the determination of the game mechanism, the testing method, etc. I think this helped me to design the game of the final project.
+It was during this week that I began learning the C# language and attempted to create my first C# script.
 
 2.
-https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/blob/main/week3.md
+https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/blob/main/week16.md
 
-This is an interactive process in my sprint1. This interactive attempt allowed me to learn the basic logic and methods of interaction in uniy.
+This practical exercise was a test of my three months of C# learning. During this week, I wrote many scripts to implement the functions we wanted to achieve in the project. The final result—although messy (with a lot of redundant code and high coupling between functions, making it difficult to modify and maintain)—successfully achieved all the functions we wanted!
 
 3.
-https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/blob/main/week8.md
+https://git.arts.ac.uk/24013372/Responsive-Environments-Blog-2024/blob/main/week17.md
 
-This is my attempt at the visual part of touch designer when I was doing sprint 2. I divided the directions I was considering into modules according to their functions, and roughly mentioned the problems I encountered and the thoughts on the settings of each node.
+This week was also a great opportunity to put into practice what I had learned over the past month or so about shaders. I successfully created a two-colour toon-style shader.
