@@ -4,9 +4,13 @@
 <img width="962" alt="截屏2025-06-17 23 18 29" src="https://git.arts.ac.uk/24012412/Mingjie-Li-Environments-Blog-2024/assets/1360/4653f32d-766b-4530-b1bf-79a9637d88af">
 
 Team Members: 
+
 >Boyang Zhao 24013372
+
 >Qingyi Gao 24013126
+
 >Zijing Zou 2400476
+
 >Mingjie Li 24012412
 
 ---
