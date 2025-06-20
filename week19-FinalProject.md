@@ -71,8 +71,6 @@ The core focus of this project is "seemingly free behavior but actually manipula
 
 ## My Responsibilities & Contributions in Sanctuary
 
-### Phone Interaction System & Core Mechanics
-
 I participated in concept development, game mechanics design, and art style establishment. I used Unity to build the main interaction logic and implemented stylised rendering effects through Shader Graph to ensure visual consistency with the game theme. I was responsible for the complete design and development of the puzzle game in Scene 1 and assisted in completing the power failure interaction section in Scene 4. I created the player controller and item interaction system, continuously optimising operational smoothness and system stability based on requirements. I also integrated engineering files submitted by team members, standardised resource structures, resolved version conflicts and compatibility issues, and ensured the project ran smoothly. Tools used included Unity 3D, Shader Graph, Animator, and Visual Studio. (Detailed work content can be found in the weekly markdown files.)
 
 ---
